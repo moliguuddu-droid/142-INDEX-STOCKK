@@ -1,0 +1,8 @@
+{
+  "appId": "com.index.stock.new142",
+  "appName": "142 INDEX STOCK",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
